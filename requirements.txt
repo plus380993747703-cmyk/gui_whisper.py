@@ -1,0 +1,9 @@
+openai-whisper
+torch
+pydub
+python-docx
+psutil
+simpleaudio
+noisereduce
+scipy
+numpy
