@@ -17,13 +17,11 @@
 
 ## 🚀 Запуск
 
-1. Скачайте проект или клонируйте:
-
-git clone https://github.com/ВАШ_ПРОФИЛЬ/ВАШ_РЕПО.git
+1. Скачайте проект:
+ https://github.com/plus380993747703-cmyk/gui_whisper.py
 
 
 2. Запустите файл:
-
 run.bat
 
 
@@ -41,18 +39,8 @@ run.bat
 - **FFmpeg** (нужен для обработки аудио)
 
 Скачать FFmpeg:
-
 https://www.gyan.dev/ffmpeg/builds/
 
 После установки добавьте `ffmpeg/bin` в PATH.
 
 ---
-
-## 🛠 Структура проекта
-
-WHISPER/
-│
-├─ gui_whisper.py # основной GUI
-├─ run.bat # автоустановка + запуск
-├─ requirements.txt # зависимости
-└─ README.md # документация
