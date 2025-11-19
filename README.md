@@ -18,8 +18,7 @@
 ## 🚀 Запуск
 
 1. Скачайте проект:
- https://github.com/plus380993747703-cmyk/gui_whisper.py
-
+ **git clone https://github.com/plus380993747703-cmyk/gui_whisper.py.git**
 
 2. Запустите файл:
 **run.bat**
